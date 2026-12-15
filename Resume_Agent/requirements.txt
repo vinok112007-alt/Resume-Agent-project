@@ -1,0 +1,11 @@
+crewai
+crewai-tools
+streamlit
+python-dotenv
+pymupdf
+python-docx
+requests
+beautifulsoup4
+sentence-transformers
+scikit-learn
+litellmy
